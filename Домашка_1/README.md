@@ -67,11 +67,11 @@ flowchart LR
     X[X] --> NX[¬X]
     Y[Y] --> OR1[Y ∨ Z]
     Z[Z] --> OR1
-    NX --> I1[¬X → (Y ∨ Z)]
+    NX --> I1["¬X → (Y ∨ Z)"]
     OR1 --> I1
     NX --> I2[¬X → Y]
     Y --> I2
-    I2 --> OR2[(¬X → Y) ∨ Z]
+    I2 --> OR2["(¬X → Y) ∨ Z"]
     Z --> OR2
     OR1 --> OR3[общая правая часть]
     OR2 --> OR3
@@ -94,11 +94,11 @@ flowchart LR
     A[A] --> N1[¬A]
     B[B] --> I1[¬A ∧ B]
     N1 --> I1
-    I1 --> N2[¬(¬A ∧ B)]
+    I1 --> N2["¬(¬A ∧ B)"]
     B --> N3[¬B]
     A --> I2[¬B ∧ ¬A]
     N3 --> I2
-    I2 --> N4[¬(¬B ∧ ¬A)]
+    I2 --> N4["¬(¬B ∧ ¬A)"]
     N2 --> O[И исходных частей]
     N4 --> O
     O --> F[F = A]
