@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" style="background:#ffffff;font-family:Arial,sans-serif;font-size:13px">
+<title>Схема задания 1</title>
+<text x="35" y="45" text-anchor="end" fill="#111" font-weight="bold">x</text>
+<text x="35" y="95" text-anchor="end" fill="#111" font-weight="bold">z</text>
+<text x="35" y="145" text-anchor="end" fill="#111" font-weight="bold">y</text>
+<polyline points="45,40 120,40" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="45,90 120,90" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="120" y="25" width="70" height="80" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
+<text x="155.0" y="70.0" text-anchor="middle" font-weight="bold" fill="#111">x → z</text>
+<polyline points="45,140 120,140" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="120" y="120" width="60" height="40" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
+<text x="150.0" y="145.0" text-anchor="middle" font-weight="bold" fill="#111">НЕ (y')</text>
+<polyline points="190,65 260,65" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="180,140 230,140 230,95 260,95" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="260" y="45" width="70" height="70" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
+<text x="295.0" y="85.0" text-anchor="middle" font-weight="bold" fill="#111">И (·)</text>
+<polyline points="45,40 80,40 80,190 260,190" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="260" y="170" width="60" height="40" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
+<text x="290.0" y="195.0" text-anchor="middle" font-weight="bold" fill="#111">НЕ (x')</text>
+<polyline points="330,80 410,80 410,115 440,115" fill="none" stroke="#222" stroke-width="1.6"/>
+<polyline points="320,190 410,190 410,145 440,145" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="440" y="95" width="80" height="70" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
+<text x="480.0" y="135.0" text-anchor="middle" font-weight="bold" fill="#111">→</text>
+<polyline points="520,130 580,130" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="590" y="135" text-anchor="start" fill="#111" font-weight="bold">f</text>
+</svg>
