@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="260" viewBox="0 0 660 260" style="background:#000000;font-family:Arial,sans-serif">
 <rect x="0" y="226" width="660" height="34" fill="#141414"/>
-<text x="20" y="248" fill="#cccccc" font-size="14">x = 1   y = 0   z = 1   ->   f = 0</text>
+<text x="20" y="248" fill="#cccccc" font-size="14">x = 1   y = 0   z = 1   -&gt;   f = 0</text>
 <text x="70" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">x</text>
 <text x="87" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
 <text x="70" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">z</text>

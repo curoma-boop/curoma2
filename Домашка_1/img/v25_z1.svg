@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background:#000000;font-family:Arial,sans-serif">
 <rect x="0" y="216" width="600" height="34" fill="#141414"/>
-<text x="20" y="238" fill="#cccccc" font-size="14">A = 1   B = 1   C = 0   ->   F = 0   (X = 4)</text>
-<text x="80" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A (X>1)</text>
+<text x="20" y="238" fill="#cccccc" font-size="14">A = 1   B = 1   C = 0   -&gt;   F = 0   (X = 4)</text>
+<text x="80" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A (X&gt;1)</text>
 <text x="97" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
-<text x="80" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">B (X<5)</text>
+<text x="80" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">B (X&lt;5)</text>
 <text x="97" y="120" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
-<text x="80" y="190" text-anchor="end" fill="#aaaaaa" font-size="14">C (X<3)</text>
+<text x="80" y="190" text-anchor="end" fill="#aaaaaa" font-size="14">C (X&lt;3)</text>
 <text x="97" y="190" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
 <polyline points="110,50 200,50 200,72 280,72" fill="none" stroke="#00ff00" stroke-width="2.5"/>
 <polyline points="110,115 180,115" fill="none" stroke="#00ff00" stroke-width="2.5"/>
