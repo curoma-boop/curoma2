@@ -1,26 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" style="background:#ffffff;font-family:Arial,sans-serif;font-size:13px">
-<title>Схема задания 1</title>
-<text x="35" y="45" text-anchor="end" fill="#111" font-weight="bold">x</text>
-<text x="35" y="95" text-anchor="end" fill="#111" font-weight="bold">z</text>
-<text x="35" y="145" text-anchor="end" fill="#111" font-weight="bold">y</text>
-<polyline points="45,40 120,40" fill="none" stroke="#222" stroke-width="1.6"/>
-<polyline points="45,90 120,90" fill="none" stroke="#222" stroke-width="1.6"/>
-<rect x="120" y="25" width="70" height="80" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
-<text x="155.0" y="70.0" text-anchor="middle" font-weight="bold" fill="#111">x → z</text>
-<polyline points="45,140 120,140" fill="none" stroke="#222" stroke-width="1.6"/>
-<rect x="120" y="120" width="60" height="40" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
-<text x="150.0" y="145.0" text-anchor="middle" font-weight="bold" fill="#111">НЕ (y')</text>
-<polyline points="190,65 260,65" fill="none" stroke="#222" stroke-width="1.6"/>
-<polyline points="180,140 230,140 230,95 260,95" fill="none" stroke="#222" stroke-width="1.6"/>
-<rect x="260" y="45" width="70" height="70" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
-<text x="295.0" y="85.0" text-anchor="middle" font-weight="bold" fill="#111">И (·)</text>
-<polyline points="45,40 80,40 80,190 260,190" fill="none" stroke="#222" stroke-width="1.6"/>
-<rect x="260" y="170" width="60" height="40" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
-<text x="290.0" y="195.0" text-anchor="middle" font-weight="bold" fill="#111">НЕ (x')</text>
-<polyline points="330,80 410,80 410,115 440,115" fill="none" stroke="#222" stroke-width="1.6"/>
-<polyline points="320,190 410,190 410,145 440,145" fill="none" stroke="#222" stroke-width="1.6"/>
-<rect x="440" y="95" width="80" height="70" rx="4" fill="#f5f7fa" stroke="#222" stroke-width="1.8"/>
-<text x="480.0" y="135.0" text-anchor="middle" font-weight="bold" fill="#111">→</text>
-<polyline points="520,130 580,130" fill="none" stroke="#222" stroke-width="1.6"/>
-<text x="590" y="135" text-anchor="start" fill="#111" font-weight="bold">f</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="260" viewBox="0 0 660 260" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="226" width="660" height="34" fill="#141414"/>
+<text x="20" y="248" fill="#cccccc" font-size="14">x = 1   y = 0   z = 1   ->   f = 0</text>
+<text x="70" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">x</text>
+<text x="87" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="70" y="120" text-anchor="end" fill="#aaaaaa" font-size="14">z</text>
+<text x="87" y="120" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="70" y="185" text-anchor="end" fill="#aaaaaa" font-size="14">y</text>
+<text x="87" y="185" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="100,50 160,50" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polygon points="160,36 160,64 184,50" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="188" cy="50" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="192,50 250,50 250,70 270,70" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="100,115 250,115 250,95 275,95" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 270,60 Q 282,82 270,104 Q 296,104 312,82 Q 296,60 270,60 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="100,180 160,180" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polygon points="160,166 160,194 184,180" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="188" cy="180" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="312,82 360,82 360,115 390,115" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="192,180 360,180 360,140 390,140" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 390,105 L 412,105 A 22,22 0 0,1 412,149 L 390,149 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="434,127 465,127" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polygon points="465,113 465,141 489,127" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="493" cy="127" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="497,127 525,127 525,135 545,135" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="220,50 220,205 525,205 525,160 545,160" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 540,125 Q 552,147 540,169 Q 566,169 582,147 Q 566,125 540,125 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="582,147 615,147" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="625" y="152" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="647" y="152" text-anchor="start" fill="#aaaaaa" font-size="14">f</text>
 </svg>
