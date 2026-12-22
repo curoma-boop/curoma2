@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="220" viewBox="0 0 520 220" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="186" width="520" height="34" fill="#141414"/>
+<text x="20" y="208" fill="#cccccc" font-size="14">Упрощённая РКС: h = x' ∨ y   |   x = 1  y = 1  -&gt;  h = 1</text>
+<text x="55" y="100" text-anchor="end" fill="#aaaaaa" font-size="14">Вход</text>
+<text x="72" y="100" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<polyline points="85,95 155,95" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="155" cy="95" r="3.5" fill="#00ff00"/>
+<polyline points="155,55 155,135" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="155,55 225,55" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="225" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="275" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="275" y1="46" x2="275" y2="58" stroke="#cccccc" stroke-width="2"/>
+<line x1="228" y1="55" x2="269" y2="39" stroke="#dddddd" stroke-width="2.3"/>
+<text x="250.0" y="36" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">x'</text>
+<polyline points="275,55 355,55" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="155,135 225,135" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="225" cy="135" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="275" cy="135" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="228" y1="135" x2="272" y2="135" stroke="#00ff00" stroke-width="2.5"/>
+<text x="250.0" y="116" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">y</text>
+<polyline points="275,135 355,135" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="355,55 355,135" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="355" cy="95" r="3.5" fill="#00ff00"/>
+<polyline points="355,95 435,95" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<text x="445" y="100" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<text x="467" y="100" text-anchor="start" fill="#aaaaaa" font-size="14">h</text>
+</svg>

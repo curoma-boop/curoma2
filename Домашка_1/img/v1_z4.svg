@@ -1,32 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" style="background:#000000;font-family:Arial,sans-serif">
-<rect x="0" y="186" width="600" height="34" fill="#141414"/>
-<text x="20" y="208" fill="#cccccc" font-size="14">A = 0  B = 0  -&gt;  F = 0 (тождественно ложно)</text>
-<text x="45" y="60" text-anchor="end" fill="#aaaaaa" font-size="14">A</text>
-<text x="62" y="60" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
-<text x="45" y="140" text-anchor="end" fill="#aaaaaa" font-size="14">B</text>
-<text x="62" y="140" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
-<polyline points="75,55 180,55" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polyline points="75,135 115,135" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polygon points="115,121 115,149 139,135" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<circle cx="143" cy="135" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="147,135 165,135 165,80 180,80" fill="none" stroke="#00ff00" stroke-width="2.5"/>
-<path d="M 180,45 L 202,45 A 22,22 0 0,1 202,89 L 180,89 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<polyline points="224,67 255,67" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polygon points="255,53 255,81 279,67" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<circle cx="283" cy="67" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="75,135 185,135" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polyline points="95,55 95,160 115,160" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polygon points="115,146 115,174 139,160" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<circle cx="143" cy="160" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="147,160 185,160" fill="none" stroke="#00ff00" stroke-width="2.5"/>
-<path d="M 180,125 Q 192,147 180,169 Q 206,169 222,147 Q 206,125 180,125 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<polyline points="222,147 255,147" fill="none" stroke="#00ff00" stroke-width="2.5"/>
-<polygon points="255,133 255,161 279,147" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<circle cx="283" cy="147" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="287,67 360,67 360,95 400,95" fill="none" stroke="#00ff00" stroke-width="2.5"/>
-<polyline points="287,147 360,147 360,120 400,120" fill="none" stroke="#707070" stroke-width="2.5"/>
-<path d="M 400,85 L 422,85 A 22,22 0 0,1 422,129 L 400,129 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<polyline points="444,107 510,107" fill="none" stroke="#707070" stroke-width="2.5"/>
-<text x="520" y="112" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
-<text x="542" y="112" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="226" width="640" height="34" fill="#141414"/>
+<text x="20" y="248" fill="#cccccc" font-size="14">A = 0   B = 0   -&gt;   F = 0 (тождественно ложно)</text>
+<text x="40" y="55" text-anchor="end" fill="#aaaaaa" font-size="14">A</text>
+<text x="57" y="55" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="40" y="160" text-anchor="end" fill="#aaaaaa" font-size="14">B</text>
+<text x="57" y="160" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<polyline points="70,50 200,50" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="95" cy="50" r="3.5" fill="#707070"/>
+<polyline points="70,155 115,155" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="115" cy="155" r="3.5" fill="#707070"/>
+<polyline points="115,155 115,90 130,90" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polygon points="130,76 130,104 154,90" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="158" cy="90" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="162,90 180,90 180,75 200,75" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 200,40 L 222,40 A 22,22 0 0,1 222,84 L 200,84 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="244,62 275,62" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polygon points="275,48 275,76 299,62" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="303" cy="62" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="115,155 205,155" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="95,50 95,185 130,185" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polygon points="130,171 130,199 154,185" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="158" cy="185" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="162,185 205,185" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<path d="M 200,148 Q 212,170 200,192 Q 226,192 242,170 Q 226,148 200,148 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<polyline points="242,170 275,170" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polygon points="275,156 275,184 299,170" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="303" cy="170" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="307,62 380,62 380,104 420,104" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="307,170 380,170 380,128 420,128" fill="none" stroke="#707070" stroke-width="2.5"/>
+<path d="M 413,94 Q 425,116 413,138" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<path d="M 420,94 Q 432,116 420,138 Q 446,138 462,116 Q 446,94 420,94 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
+<circle cx="466" cy="116" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<polyline points="470,116 555,116" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="565" y="121" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="587" y="121" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
 </svg>

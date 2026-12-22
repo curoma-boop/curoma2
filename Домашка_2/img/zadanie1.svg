@@ -10,7 +10,8 @@
 <polyline points="100,50 160,50" fill="none" stroke="#00ff00" stroke-width="2.5"/>
 <polygon points="160,36 160,64 184,50" fill="none" stroke="#cccccc" stroke-width="2.2"/>
 <circle cx="188" cy="50" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="192,50 250,50 250,70 270,70" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="192,50 250,50 250,70 275,70" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="220" cy="50" r="3.5" fill="#707070"/>
 <polyline points="100,115 250,115 250,95 275,95" fill="none" stroke="#00ff00" stroke-width="2.5"/>
 <path d="M 270,60 Q 282,82 270,104 Q 296,104 312,82 Q 296,60 270,60 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
 <polyline points="100,180 160,180" fill="none" stroke="#707070" stroke-width="2.5"/>

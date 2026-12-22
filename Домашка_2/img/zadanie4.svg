@@ -1,17 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" style="background:#000000;font-family:Arial,sans-serif">
-<rect x="0" y="156" width="520" height="34" fill="#141414"/>
-<text x="20" y="178" fill="#cccccc" font-size="14">x = 1   y = 0   -&gt;   F = 0</text>
-<text x="70" y="60" text-anchor="end" fill="#aaaaaa" font-size="14">x</text>
-<text x="87" y="60" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
-<text x="70" y="125" text-anchor="end" fill="#aaaaaa" font-size="14">y</text>
-<text x="87" y="125" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">L</text>
-<polyline points="100,55 180,55" fill="none" stroke="#00ff00" stroke-width="2.5"/>
-<polygon points="180,41 180,69 204,55" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<circle cx="208" cy="55" r="4" fill="#000000" stroke="#cccccc" stroke-width="2"/>
-<polyline points="212,55 270,55 270,75 305,75" fill="none" stroke="#707070" stroke-width="2.5"/>
-<polyline points="100,120 270,120 270,100 305,100" fill="none" stroke="#707070" stroke-width="2.5"/>
-<path d="M 300,65 Q 312,87 300,109 Q 326,109 342,87 Q 326,65 300,65 Z" fill="none" stroke="#cccccc" stroke-width="2.2"/>
-<polyline points="342,87 430,87" fill="none" stroke="#707070" stroke-width="2.5"/>
-<text x="440" y="92" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
-<text x="462" y="92" text-anchor="start" fill="#aaaaaa" font-size="14">F</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="290" viewBox="0 0 740 290" style="background:#000000;font-family:Arial,sans-serif">
+<rect x="0" y="256" width="740" height="34" fill="#141414"/>
+<text x="20" y="278" fill="#cccccc" font-size="14">РКС: h = (x·y ∨ z' ∨ x') · (x' ∨ y)   |   x = 1  y = 0  z = 1  -&gt;  h = 0</text>
+<text x="40" y="130" text-anchor="end" fill="#aaaaaa" font-size="14">Вход</text>
+<text x="57" y="130" text-anchor="end" fill="#ffffff" font-size="15" font-weight="bold">H</text>
+<polyline points="70,125 110,125" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="110" cy="125" r="3.5" fill="#00ff00"/>
+<polyline points="110,55 110,195" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<polyline points="110,55 150,55" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="150" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="200" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="153" y1="55" x2="197" y2="55" stroke="#00ff00" stroke-width="2.5"/>
+<text x="175.0" y="36" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">x</text>
+<polyline points="200,55 245,55" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="245" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="295" cy="55" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="248" y1="55" x2="290" y2="40" stroke="#dddddd" stroke-width="2.3"/>
+<text x="270.0" y="36" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">y</text>
+<polyline points="295,55 365,55" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="110,125 200,125" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="200" cy="125" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="250" cy="125" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="250" y1="116" x2="250" y2="128" stroke="#cccccc" stroke-width="2"/>
+<line x1="203" y1="125" x2="244" y2="109" stroke="#dddddd" stroke-width="2.3"/>
+<text x="225.0" y="106" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">z'</text>
+<polyline points="250,125 365,125" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="110,195 200,195" fill="none" stroke="#00ff00" stroke-width="2.5"/>
+<circle cx="200" cy="195" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="250" cy="195" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="250" y1="186" x2="250" y2="198" stroke="#cccccc" stroke-width="2"/>
+<line x1="203" y1="195" x2="244" y2="179" stroke="#dddddd" stroke-width="2.3"/>
+<text x="225.0" y="176" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">x'</text>
+<polyline points="250,195 365,195" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="365,55 365,195" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="365" cy="125" r="3.5" fill="#707070"/>
+<polyline points="365,125 430,125" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="430" cy="125" r="3.5" fill="#707070"/>
+<polyline points="430,85 430,165" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="430,85 495,85" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="495" cy="85" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="545" cy="85" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="545" y1="76" x2="545" y2="88" stroke="#cccccc" stroke-width="2"/>
+<line x1="498" y1="85" x2="539" y2="69" stroke="#dddddd" stroke-width="2.3"/>
+<text x="520.0" y="66" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">x'</text>
+<polyline points="545,85 610,85" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="430,165 495,165" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="495" cy="165" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<circle cx="545" cy="165" r="3" fill="#000000" stroke="#cccccc" stroke-width="2"/>
+<line x1="498" y1="165" x2="540" y2="150" stroke="#dddddd" stroke-width="2.3"/>
+<text x="520.0" y="146" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">y</text>
+<polyline points="545,165 610,165" fill="none" stroke="#707070" stroke-width="2.5"/>
+<polyline points="610,85 610,165" fill="none" stroke="#707070" stroke-width="2.5"/>
+<circle cx="610" cy="125" r="3.5" fill="#707070"/>
+<polyline points="610,125 670,125" fill="none" stroke="#707070" stroke-width="2.5"/>
+<text x="680" y="130" text-anchor="start" fill="#ffffff" font-size="15" font-weight="bold">L</text>
+<text x="702" y="130" text-anchor="start" fill="#aaaaaa" font-size="14">h</text>
 </svg>
