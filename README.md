@@ -1,1 +1,1 @@
-# curoma2
+# - [Репозиторий учителя](https://gitflic.ru/project/mathros/mfua.git)
